@@ -1,0 +1,6 @@
+{
+  "name": "다향재 태릉입구점",
+  "description": "다향재 태릉입구점 안내 페이지 및 Gemini API 기반 안내 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
